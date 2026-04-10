@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "namePrefix": {
+      "value": "nakama-dev"
+    },
+    "postgresAdminLogin": {
+      "value": "nakamaadmin"
+    },
+    "guessItAcrTag": {
+      "value": "v2"
+    },
+    "nakamaGuessItImage": {
+      "value": "nakamadevnhohuplm2htzk.azurecr.io/guessit-nakama:v2"
+    }
+  }
+}

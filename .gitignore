@@ -1,0 +1,15 @@
+# Bicep compile output
+**/main.json
+
+# Local / secrets
+.env
+.env.*
+*.pem
+*.pfx
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vs/
+*.user
